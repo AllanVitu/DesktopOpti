@@ -22,6 +22,7 @@ pourquoi, et comment alléger le contexte : [`docs/PLUGINS.md`](docs/PLUGINS.md)
 
 1. Installe [Claude Code](https://code.claude.com/docs/en/setup), Git, Python 3
    et Node.js (sous Windows, Git for Windows fournit le Bash des hooks).
-2. Clone ce dépôt et lance `claude` à sa racine.
-3. Accepte l'installation des plugins et des serveurs MCP proposée au démarrage
-   (sinon : `/plugin` et `/mcp`).
+2. Clone ce dépôt et ouvre un terminal à sa racine.
+3. Installe les plugins une fois : `bash scripts/install-claude-plugins.sh`.
+4. Lance `claude` et accepte les serveurs MCP du projet quand il te le demande
+   (ou via `/mcp`).

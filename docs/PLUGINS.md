@@ -82,8 +82,11 @@ claude mcp add --transport http plugkit https://api.plugkit.co/mcp
 ## Comment ça marche
 
 - **Plugins** : déclarés dans `.claude/settings.json` (`extraKnownMarketplaces`
-  et `enabledPlugins`). À l'ouverture du dossier, Claude Code propose d'installer
-  les marketplaces et les plugins ; sinon, tape `/plugin`.
+  et `enabledPlugins`). Claude Code ne les installe **pas** tout seul : lance une
+  fois par clone `bash scripts/install-claude-plugins.sh`, puis ouvre une nouvelle
+  session (ou `/reload-plugins`). Dans une session cloud (claude.ai/code), les
+  marketplaces du dépôt ne sont pas ajoutées : il faut lancer ce même script dans
+  le script de configuration (setup script) de l'environnement cloud.
 - **Serveurs MCP** : déclarés dans `.mcp.json`. Claude Code demande ton accord à
   la première utilisation. `godot`, `blender` et `unreal-mcp` pilotent des
   logiciels installés sur ton ordinateur : ils fonctionnent dans une session
